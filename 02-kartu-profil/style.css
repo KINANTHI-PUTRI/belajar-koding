@@ -1,0 +1,62 @@
+:root {
+  --utama: #1f6f54;
+  --lembut: #e6f2ed;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--lembut);
+  font-family: system-ui, sans-serif;
+}
+
+.kartu {
+  width: min(320px, 90vw);
+  padding: 32px 24px;
+  text-align: center;
+  background: white;
+  border-radius: 16px;
+}
+
+.avatar {
+  width: 88px;
+  height: 88px;
+  margin: 0 auto;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--utama);
+  color: white;
+  font-size: 2rem;
+}
+
+.keahlian {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.keahlian li {
+  padding: 4px 12px;
+  border-radius: 99px;
+  background: var(--lembut);
+}
+
+.tombol {
+  display: block;
+  margin-top: 24px;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--utama);
+  color: white;
+  text-decoration: none;
+}
+
+.tombol:hover,
+.tombol:focus-visible { background: #154d3a; }

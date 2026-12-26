@@ -6,6 +6,7 @@ Setiap folder adalah satu projek yang berdiri sendiri.
 ## Projek
 
 - [x] [01 Konversi suhu](01-konversi-suhu) - Python
+- [x] [02 Kartu profil](02-kartu-profil) - HTML, CSS
 
 ## Projek di repo terpisah
 
